@@ -1,0 +1,23 @@
+{
+    "name": "google-translate-skill",
+    "version": "1.0.0",
+    "description": "Google 多语言翻译处理技能 (支持 Google Translate API)",
+    "main": "src/utils.js",
+    "bin": {
+        "google-translate": "./bin/google-translate.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "i18n",
+        "translate",
+        "google-translate"
+    ],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "node-fetch": "^3.3.2"
+    }
+}
